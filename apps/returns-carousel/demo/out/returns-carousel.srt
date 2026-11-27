@@ -1,0 +1,75 @@
+1
+00:00:03,215 --> 00:00:06,993
+After Christmas the returns mountain arrives, and binning
+
+2
+00:00:06,993 --> 00:00:10,175
+sealed seasonal stock throws away real recovery.
+
+3
+00:00:10,625 --> 00:00:16,585
+Returns Carousel puts every ungraded parcel on a rotating brass-and-oak sorting turntable.
+
+4
+00:00:17,635 --> 00:00:20,943
+Switch to the Age lens to spot parcels past
+
+5
+00:00:20,943 --> 00:00:25,635
+fourteen days with scuffed corners and accruing holding cost.
+
+6
+00:00:26,085 --> 00:00:28,859
+Switch to Net recovery to see which returns
+
+7
+00:00:28,859 --> 00:00:31,955
+still earn margin versus negative disposal fees.
+
+8
+00:00:32,766 --> 00:00:35,540
+Clicking an aged parcel in Today focuses it
+
+9
+00:00:35,540 --> 00:00:38,636
+on the belt and opens the quick-grade inspector.
+
+10
+00:00:39,447 --> 00:00:42,693
+Switching View as between Grader and Returns lead
+
+11
+00:00:42,693 --> 00:00:46,137
+keeps bench grading separate from manager approvals.
+
+12
+00:00:46,944 --> 00:00:50,677
+At the Grading bench, hard safety rules run first so
+
+13
+00:00:50,677 --> 00:00:54,554
+opened food hampers can never be restocked or donated.
+
+14
+00:00:55,004 --> 00:00:59,106
+Every surviving option shows its exact net-recovery arithmetic
+
+15
+00:00:59,106 --> 00:01:01,884
+before the diverter arm sweeps the parcel.
+
+16
+00:01:02,691 --> 00:01:06,409
+Write-offs over one hundred fifty dollars require a
+
+17
+00:01:06,409 --> 00:01:09,471
+manager other than the grader to sign off.
+
+18
+00:01:09,921 --> 00:01:13,529
+The Recovery ledger reconciles every chute bin total with
+
+19
+00:01:13,529 --> 00:01:16,821
+an append-only audit trail on Microsoft Fabric Apps.
